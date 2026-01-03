@@ -1,0 +1,51 @@
+<?php
+
+return [
+    'success' => 'Success',
+    'error' => 'Error',
+    'created' => 'Created successfully',
+    'updated' => 'Updated successfully',
+    'deleted' => 'Deleted successfully',
+    'retrieved' => 'Retrieved successfully',
+    'not_found' => 'Not found',
+    'unauthorized' => 'Unauthorized',
+    'forbidden' => 'Forbidden',
+    'validation_error' => 'Validation error',
+    'server_error' => 'Server error',
+    'login_success' => 'Login successful',
+    'logout_success' => 'Logout successful',
+    'register_success' => 'Registration successful',
+    'invalid_credentials' => 'Invalid credentials',
+    'account_created' => 'Account created successfully',
+    'profile_updated' => 'Profile updated successfully',
+    'password_updated' => 'Password updated successfully',
+    'email_verified' => 'Email verified successfully',
+    'otp_sent' => 'OTP sent successfully',
+    'otp_verified' => 'OTP verified successfully',
+    'password_reset' => 'Password reset successfully',
+    'file_uploaded' => 'File uploaded successfully',
+    'payment_success' => 'Payment successful',
+    'order_placed' => 'Order placed successfully',
+    'subscription_active' => 'Subscription active',
+    'subscription_expired' => 'Subscription expired',
+    'notification_sent' => 'Notification sent',
+    'welcome' => 'Welcome to our application',
+    'goodbye' => 'Goodbye, see you soon',
+    'thanks' => 'Thank you',
+    'confirm_action' => 'Are you sure you want to perform this action?',
+    'validation_failed' => 'Validation failed',
+
+    'bad_request' => 'Bad request',
+
+    // Common phrases
+    'please_try_again' => 'Please try again',
+    'something_went_wrong' => 'Something went wrong',
+    'operation_successful' => 'Operation successful',
+    'operation_failed' => 'Operation failed',
+
+    // Time
+    'just_now' => 'Just now',
+    'minutes_ago' => ':count minutes ago',
+    'hours_ago' => ':count hours ago',
+    'days_ago' => ':count days ago',
+];
