@@ -392,4 +392,3 @@ if (!function_exists('checkComponentFile')) {
         ];
     }
 }
-///var/www/l12v3/resources/js/views/pages/Dashboard.vue

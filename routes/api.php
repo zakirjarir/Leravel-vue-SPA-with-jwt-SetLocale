@@ -1,5 +1,7 @@
 <?php
 
+use Illuminate\Http\Request;
+use Illuminate\Support\Facades\Route;
 
 Route::middleware(\App\Http\Middleware\SetLocale::class)->group(function () {
 
@@ -17,3 +19,4 @@ Route::middleware(\App\Http\Middleware\SetLocale::class)->group(function () {
         Route::post('complete_profile', [\App\Http\Controllers\Auth\UserAccountCreateController::class, 'completeProfile']);
     });
 });
+
